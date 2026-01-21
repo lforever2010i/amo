@@ -22,6 +22,10 @@ use Tim168\SearchEngineRank\DocxTemplateApplier;
 $errors = [];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    if (!class_exists('ZipArchive')) {
+        $errors[] = '当前 PHP 环境未启用 ZipArchive 扩展。请在 php.ini 中开启 zip 扩展后再试。';
+    }
+
     $template = $_FILES['template'] ?? null;
     $document = $_FILES['document'] ?? null;
 

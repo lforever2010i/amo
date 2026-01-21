@@ -80,6 +80,7 @@ $ composer require tim168/search-engine-rank
 ### 常见问题
 - **只能用 .docx 吗？** 是的，目前仅支持 `.docx` 格式。
 - **点了没反应？** 请确认服务窗口仍在运行，并检查是否有报错提示。
+- **提示 `Class 'ZipArchive' not found`？** 说明 PHP 未启用 zip 扩展。请在 `php.ini` 中启用 `extension=zip`，重启服务后再试。
 
 ## 目前支持的搜索引擎
 |  名称| 标示  | 备注  |
