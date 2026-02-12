@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>汉字词语与成语生成器</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/pinyin-pro@3.26.0/dist/index.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>汉字词语与成语生成器</h1>
+    <p class="desc">输入一个汉字，自动生成 10 个词语和 5 个成语（成语数据源：中国成语字典库 chinese-xinhua）。</p>
+
+    <div class="controls">
+      <label for="hanziInput">请输入汉字：</label>
+      <input id="hanziInput" maxlength="1" placeholder="如：春" />
+      <button id="generateBtn">生成</button>
+      <button id="downloadPdfBtn" disabled>下载 PDF</button>
+      <button id="printBtn" disabled>打印</button>
+    </div>
+
+    <section id="result" class="result hidden">
+      <h2>生成结果</h2>
+      <p id="meta"></p>
+
+      <div class="list-wrap">
+        <h3>10 个词语</h3>
+        <ol id="wordList"></ol>
+      </div>
+
+      <div class="list-wrap">
+        <h3>5 个成语</h3>
+        <ol id="idiomList"></ol>
+      </div>
+    </section>
+
+    <p id="status" class="status">正在准备词库，请稍候...</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

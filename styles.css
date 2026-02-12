@@ -1,0 +1,81 @@
+:root {
+  color-scheme: light;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #1f2d3d;
+}
+
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(31, 45, 61, 0.08);
+  padding: 1.5rem 1.8rem 2rem;
+}
+
+h1, h2, h3 { margin-top: 0; }
+.desc { color: #52647a; }
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  align-items: center;
+  margin: 1rem 0;
+}
+
+input {
+  width: 100px;
+  padding: 0.45rem 0.6rem;
+  font-size: 1.05rem;
+}
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+  font-size: 0.95rem;
+  color: #fff;
+  background: #3078ff;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #9fb7ea;
+  cursor: not-allowed;
+}
+
+.hidden { display: none; }
+
+.status {
+  color: #27599f;
+  background: #e8f1ff;
+  border-radius: 8px;
+  padding: 0.65rem 0.8rem;
+}
+
+.list-wrap {
+  border-top: 1px solid #e5ebf3;
+  margin-top: 1rem;
+  padding-top: 0.8rem;
+}
+
+ol {
+  margin-top: 0.6rem;
+  padding-left: 1.5rem;
+}
+
+li {
+  margin: 0.35rem 0;
+  line-height: 1.8;
+}
+
+ruby rt {
+  color: #305890;
+  font-size: 0.72rem;
+}
